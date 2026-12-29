@@ -1,54 +1,174 @@
 <!DOCTYPE html>
 <html lang="zh-Hant">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>賴郁雯｜About Me</title>
-<style>
-*{box-sizing:border-box}
-body{margin:0;min-height:100vh;padding:28px;background:#fff;color:#292326;font-family:Arial,"Noto Sans TC",sans-serif;display:grid;place-items:center}
-main{width:min(100%,1100px);display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:clamp(24px,5vw,64px);animation:fade 1s ease both}
-.photo{margin:0;position:relative}
-.photo img{display:block;width:100%;height:min(76vh,760px);object-fit:cover;object-position:center 28%;border-radius:4px;animation:float 5s ease-in-out infinite}
-.heart{position:absolute;color:#d58da5;font-size:38px;animation:twinkle 2.5s ease-in-out infinite}
-.heart.a{left:12px;top:18px}.heart.b{right:12px;bottom:20px;animation-delay:1.2s}
-.details{text-align:center;padding:16px 8px}
-.brand{color:#c77f98;font-weight:700;letter-spacing:5px;font-size:clamp(14px,2vw,21px);margin:0 0 8px}
-h1{font-family:Georgia,serif;font-size:clamp(58px,9vw,112px);font-weight:400;line-height:1;margin:0;letter-spacing:-4px}
-.favorite{font-family:cursive;color:#c77f98;font-size:clamp(24px,4vw,38px);margin:8px 0 32px}
-.about{display:inline-block;color:#c77f98;font-family:cursive;font-size:clamp(30px,4vw,44px);border:2px solid #dba0b3;border-radius:50%;padding:5px 28px;margin-bottom:26px;transform:rotate(-3deg)}
-.info{display:grid;gap:18px;text-align:left;max-width:410px;margin:0 auto}
-.item{display:grid;grid-template-columns:52px 1fr;align-items:center;gap:14px;font-size:clamp(19px,2.6vw,28px);letter-spacing:1px}
-.symbol{font-size:34px;color:#705d63;text-align:center}
-.line{margin:28px auto 14px;max-width:440px;color:#d58da5;font-size:26px;letter-spacing:8px}
-.love{font-family:cursive;color:#705d63;font-size:clamp(27px,4vw,44px);margin:0}
-@keyframes fade{from{opacity:0}to{opacity:1}}
-@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-7px)}}
-@keyframes twinkle{0%,100%{opacity:.4;transform:scale(.9)}50%{opacity:1;transform:scale(1.15)}}
-@media(max-width:700px){body{padding:18px}main{grid-template-columns:1fr;gap:20px}.photo img{height:auto;max-height:52vh;object-fit:cover}.details{padding:8px 4px}h1{font-size:72px}.favorite{margin-bottom:20px}.about{margin-bottom:20px}}
-@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important}}
-</style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#ffffff">
+  <title>賴郁雯｜個人介紹</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      padding: 32px 20px;
+      display: grid;
+      place-items: center;
+      background: #fff;
+      color: #30282b;
+      font-family: Arial, "Noto Sans TC", sans-serif;
+    }
+    .page {
+      width: min(100%, 1040px);
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      align-items: center;
+      gap: clamp(28px, 6vw, 72px);
+    }
+    .photo {
+      position: relative;
+      margin: 0;
+      overflow: hidden;
+      border-radius: 8px;
+      animation: fade-up 1s ease both;
+    }
+    .photo img {
+      display: block;
+      width: 100%;
+      height: min(76vh, 720px);
+      object-fit: cover;
+      object-position: center 28%;
+      animation: float 5s ease-in-out infinite;
+    }
+    .heart {
+      position: absolute;
+      color: #d58da5;
+      font-size: 38px;
+      text-shadow: 0 2px 12px #fff;
+      animation: twinkle 2.4s ease-in-out infinite;
+      pointer-events: none;
+    }
+    .heart-one { top: 16px; left: 18px; }
+    .heart-two { right: 18px; bottom: 18px; animation-delay: 1.2s; }
+    .intro {
+      text-align: center;
+      padding: 20px 8px;
+      animation: fade-up 1s .2s ease both;
+    }
+    .brand {
+      margin: 0 0 10px;
+      color: #c77f98;
+      font-size: 15px;
+      font-weight: 700;
+      letter-spacing: 6px;
+    }
+    h1 {
+      margin: 0;
+      font-family: Georgia, serif;
+      font-size: clamp(58px, 9vw, 108px);
+      font-weight: 400;
+      letter-spacing: -4px;
+      line-height: 1;
+    }
+    .subtitle {
+      margin: 12px 0 30px;
+      color: #c77f98;
+      font-family: cursive;
+      font-size: clamp(23px, 3vw, 34px);
+    }
+    .about {
+      display: inline-block;
+      margin-bottom: 28px;
+      padding: 7px 26px;
+      border: 1.5px solid #dba0b3;
+      border-radius: 50%;
+      color: #c77f98;
+      font-family: cursive;
+      font-size: 32px;
+      transform: rotate(-3deg);
+    }
+    .facts {
+      display: grid;
+      gap: 20px;
+      width: min(100%, 370px);
+      margin: 0 auto;
+      text-align: left;
+    }
+    .fact {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+      font-size: clamp(19px, 2.5vw, 25px);
+      letter-spacing: 1px;
+    }
+    .symbol {
+      width: 38px;
+      color: #c77f98;
+      font-size: 27px;
+      text-align: center;
+    }
+    .divider {
+      margin: 30px 0 12px;
+      color: #d58da5;
+      letter-spacing: 7px;
+    }
+    .signoff {
+      margin: 0;
+      color: #806b73;
+      font-family: cursive;
+      font-size: 30px;
+    }
+    @keyframes fade-up {
+      from { opacity: 0; transform: translateY(18px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes float {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-7px); }
+    }
+    @keyframes twinkle {
+      0%, 100% { opacity: .45; transform: scale(.9); }
+      50% { opacity: 1; transform: scale(1.15); }
+    }
+    @media (max-width: 700px) {
+      body { padding: 22px 18px; }
+      .page { grid-template-columns: 1fr; gap: 18px; }
+      .photo img { height: auto; max-height: 48vh; }
+      .intro { padding: 8px 4px 20px; }
+      h1 { font-size: 72px; }
+      .subtitle { margin-bottom: 20px; }
+      .about { margin-bottom: 22px; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { animation: none !important; }
+    }
+  </style>
 </head>
 <body>
-<main>
-<figure class="photo">
-<img src="https://hips.hearstapps.com/hmg-prod/images/20230227-jisoo-in-dior-igatsooyaaa-1-1677502252.jpg?crop=1xw:1xh;center,top" alt="BLACKPINK JISOO">
-<span class="heart a" aria-hidden="true">♡</span>
-<span class="heart b" aria-hidden="true">♡</span>
-</figure>
-<section class="details">
-<p class="brand">BLACKPINK</p>
-<h1>JISOO</h1>
-<p class="favorite">My favorite ♡</p>
-<div class="about">About Me</div>
-<div class="info">
-<div class="item"><span class="symbol">♟</span><span>姓名：賴郁雯</span></div>
-<div class="item"><span class="symbol">★</span><span>興趣：追星、睡覺</span></div>
-<div class="item"><span class="symbol">♛</span><span>專長：吵</span></div>
-</div>
-<div class="line">──────── ♥ ────────</div>
-<p class="love">I love Jisoo ♡</p>
-</section>
-</main>
+  <main class="page">
+    <figure class="photo">
+      <img
+        src="https://hips.hearstapps.com/hmg-prod/images/20230227-jisoo-in-dior-igatsooyaaa-1-1677502252.jpg?crop=1xw:1xh;center,top"
+        alt="BLACKPINK 的 JISOO"
+      >
+      <span class="heart heart-one" aria-hidden="true">♡</span>
+      <span class="heart heart-two" aria-hidden="true">♡</span>
+    </figure>
+
+    <section class="intro" aria-labelledby="name">
+      <p class="brand">BLACKPINK</p>
+      <h1 id="name">JISOO</h1>
+      <p class="subtitle">My favorite ♡</p>
+      <div class="about">About Me</div>
+
+      <div class="facts">
+        <div class="fact"><span class="symbol" aria-hidden="true">♡</span><span>姓名：賴郁雯</span></div>
+        <div class="fact"><span class="symbol" aria-hidden="true">★</span><span>興趣：追星</span></div>
+        <div class="fact"><span class="symbol" aria-hidden="true">✦</span><span>專長：吵</span></div>
+      </div>
+
+      <div class="divider" aria-hidden="true">──── ♥ ────</div>
+      <p class="signoff">I love Jisoo ♡</p>
+    </section>
+  </main>
 </body>
 </html>
