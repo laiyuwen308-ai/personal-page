@@ -1,35 +1,55 @@
 <!DOCTYPE html>
 <html lang="zh-Hant">
 <head>
-<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#17131a"><title>賴郁雯｜個人介紹</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#ffffff">
+<title>賴郁雯｜個人介紹</title>
 <style>
 @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&display=swap');
-*{box-sizing:border-box}body{margin:0;padding:28px 16px;min-height:100vh;background:linear-gradient(135deg,#fce4ec,#f5b5ca 55%,#f9dce7);font-family:'Noto Sans TC',sans-serif;color:#211820;display:grid;place-items:center}
-.card{width:min(100%,760px);overflow:hidden;border-radius:28px;background:#fffdfd;box-shadow:0 24px 70px #8e4c6530}
-.banner{display:block;width:100%;height:auto;background:#17131a}
-main{padding:30px clamp(20px,6vw,44px) 36px}.intro{text-align:center;color:#786a73;line-height:1.9;margin:0 0 25px}
-h1{text-align:center;font-size:clamp(27px,6vw,38px);margin:0 0 8px;color:#281923}.sub{text-align:center;color:#a45c79;margin:0 0 28px}
-.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.item{padding:20px;border:1px solid #f3d7e2;border-radius:19px;background:linear-gradient(145deg,#fff,#fff4f8)}
-.icon{font-size:25px}.label{margin:10px 0 5px;color:#a35b77;font-size:12px;letter-spacing:2px}.value{margin:0;font-size:19px;font-weight:700}.wide{grid-column:1/-1;background:#19151c;color:white;border:0}.wide .label{color:#f6aec7}.tag{display:inline-block;margin-top:10px;padding:5px 11px;border-radius:30px;background:#fbe2eb;color:#9b4567;font-size:12px}
-.fan-photo{margin:28px 0 0;padding:12px;background:#fff;border:1px solid #f1d2df;border-radius:20px;box-shadow:0 10px 28px #8e4c6518}
-.fan-photo img{display:block;width:100%;height:auto;max-height:620px;object-fit:cover;border-radius:13px}
-.photo-caption{text-align:center;margin:12px 4px 3px;color:#a35b77;font-size:13px;letter-spacing:1px}
-footer{text-align:center;padding:0 18px 25px;color:#a18b95;font-size:12px;letter-spacing:1px}
-@media(max-width:480px){.grid{grid-template-columns:1fr}.wide{grid-column:auto}}
-</style></head>
-<body><article class="card">
-<img class="banner" src="banner.svg" alt="粉黑色電影與音樂主題插畫">
-<main><h1>嗨！我是賴郁雯 ♡</h1><p class="sub">WELCOME TO MY LITTLE WORLD</p>
-<p class="intro">歡迎來到我的個人小天地！這裡有我的興趣、日常，<br>還有滿滿的快樂能量 ✨</p>
-<section class="grid" aria-label="個人介紹">
-<div class="item"><div class="icon">🎀</div><p class="label">MY NAME</p><p class="value">賴郁雯</p></div>
-<div class="item"><div class="icon">💗</div><p class="label">MY HOBBY 01</p><p class="value">追星</p><span class="tag">追星魂燃燒中</span></div>
-<div class="item"><div class="icon">🌙</div><p class="label">MY HOBBY 02</p><p class="value">睡覺</p><span class="tag">補充能量中 Zzz</span></div>
-<div class="item wide"><div class="icon">📣</div><p class="label">MY SPECIAL SKILL</p><p class="value">專長：吵！🤣</p><span class="tag">氣氛擔當・音量全開</span></div>
-</section>
-<figure class="fan-photo">
+*{box-sizing:border-box}
+body{margin:0;padding:36px 18px;min-height:100vh;background:#fff;color:#242124;font-family:'Noto Sans TC',sans-serif;display:grid;place-items:center}
+.card{width:min(100%,850px);background:#fff;border:1px solid #eee;border-radius:24px;overflow:hidden;box-shadow:0 16px 55px #0000000b}
+header{padding:42px 28px 24px;text-align:center}
+.eyebrow{font-size:11px;letter-spacing:4px;color:#c27c96;margin:0 0 12px}
+h1{font-size:clamp(30px,6vw,44px);letter-spacing:2px;margin:0;color:#242124}
+.subtitle{margin:12px 0 0;color:#999;font-size:13px;letter-spacing:2px}
+main{padding:10px clamp(20px,6vw,58px) 42px}
+.photo{margin:0 auto 34px;max-width:590px}
+.photo img{display:block;width:100%;max-height:560px;object-fit:cover;object-position:center 30%;border-radius:16px}
+.photo figcaption{text-align:center;margin-top:12px;font-size:12px;letter-spacing:3px;color:#b87991}
+h2{text-align:center;font-size:15px;font-weight:500;letter-spacing:5px;margin:0 0 22px;color:#a16c80}
+.profile{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.item{padding:22px 12px;text-align:center;border:1px solid #eee;border-radius:15px;background:#fff}
+.symbol{font-size:23px;color:#c27c96}
+.label{font-size:10px;letter-spacing:2px;color:#aaa;margin:10px 0 7px}
+.value{font-size:18px;font-weight:700;margin:0}
+.note{text-align:center;color:#999;font-size:13px;line-height:2;margin:28px 0 0}
+footer{text-align:center;border-top:1px solid #f1f1f1;padding:18px;color:#bbb;font-size:10px;letter-spacing:3px}
+@media(max-width:520px){.profile{grid-template-columns:1fr}.item{padding:18px}}
+</style>
+</head>
+<body>
+<article class="card">
+<header>
+<p class="eyebrow">A LITTLE INTRODUCTION</p>
+<h1>嗨！我是賴郁雯</h1>
+<p class="subtitle">WELCOME TO MY LITTLE WORLD ♡</p>
+</header>
+<main>
+<figure class="photo">
 <img src="https://hips.hearstapps.com/hmg-prod/images/20230227-jisoo-in-dior-igatsooyaaa-1-1677502252.jpg?crop=1xw:1xh;center,top" alt="JISOO 穿著 Dior 造型的照片" loading="lazy">
-<figcaption class="photo-caption">🌹 JISOO · MY STAR · BLACKPINK 🌹</figcaption>
+<figcaption>JISOO · MY STAR · BLACKPINK</figcaption>
 </figure>
-</main><footer>MADE WITH LOVE · PINK MOOD FOREVER ✦</footer></article></body></html>
+<h2>ABOUT ME</h2>
+<section class="profile" aria-label="個人介紹">
+<div class="item"><div class="symbol">♡</div><p class="label">NAME</p><p class="value">賴郁雯</p></div>
+<div class="item"><div class="symbol">✧</div><p class="label">HOBBY</p><p class="value">追星</p></div>
+<div class="item"><div class="symbol">☼</div><p class="label">SPECIAL SKILL</p><p class="value">吵！</p></div>
+</section>
+<p class="note">喜歡追星，也喜歡把日常過得有趣。<br>這就是我的小小世界 ✨</p>
+</main>
+<footer>MADE WITH LOVE · SIMPLE & WHITE</footer>
+</article>
+</body>
+</html>
