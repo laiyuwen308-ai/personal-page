@@ -111,11 +111,43 @@
       color: #d58da5;
       letter-spacing: 7px;
     }
-    .signoff {
+    .motto-wrap {
+      position: relative;
+      margin: 24px auto 0;
+      padding: 18px 14px;
+      width: min(100%, 430px);
+      border-top: 1px solid #f0dce3;
+      border-bottom: 1px solid #f0dce3;
+    }
+    .motto-label {
+      margin: 0 0 9px;
+      color: #b78a98;
+      font-size: 12px;
+      letter-spacing: 5px;
+    }
+    .motto {
       margin: 0;
-      color: #806b73;
-      font-family: cursive;
-      font-size: 30px;
+      color: #9f6478;
+      font-size: clamp(20px, 3vw, 26px);
+      font-weight: 600;
+      letter-spacing: 2px;
+      line-height: 1.7;
+      animation: motto-glow 2.8s ease-in-out infinite;
+    }
+    .motto-sparkle {
+      display: inline-block;
+      margin: 0 5px;
+      color: #d6a2b2;
+      animation: sparkle-pop 1.8s ease-in-out infinite;
+    }
+    .motto-sparkle:last-child { animation-delay: .9s; }
+    @keyframes motto-glow {
+      0%, 100% { text-shadow: 0 0 2px #f5e4ea; opacity: .88; }
+      50% { text-shadow: 0 0 12px #e8b9c9, 0 0 22px #f7e3ea; opacity: 1; }
+    }
+    @keyframes sparkle-pop {
+      0%, 100% { transform: translateY(0) scale(.85) rotate(0); opacity: .55; }
+      50% { transform: translateY(-5px) scale(1.25) rotate(18deg); opacity: 1; }
     }
     @keyframes fade-up {
       from { opacity: 0; transform: translateY(18px); }
@@ -162,12 +194,19 @@
 
       <div class="facts">
         <div class="fact"><span class="symbol" aria-hidden="true">♡</span><span>姓名：賴郁雯</span></div>
-        <div class="fact"><span class="symbol" aria-hidden="true">★</span><span>興趣：追星</span></div>
+        <div class="fact"><span class="symbol" aria-hidden="true">✿</span><span>生日：11 月 19 日</span></div>
+        <div class="fact"><span class="symbol" aria-hidden="true">★</span><span>興趣：追星、聽音樂</span></div>
         <div class="fact"><span class="symbol" aria-hidden="true">✦</span><span>專長：吵</span></div>
+        <div class="fact"><span class="symbol" aria-hidden="true">♡</span><span>個性：開朗、外向</span></div>
+        <div class="fact"><span class="symbol" aria-hidden="true">♫</span><span>最喜歡：金智秀 JISOO</span></div>
+        <div class="fact"><span class="symbol" aria-hidden="true">○</span><span>最喜歡的顏色：白色</span></div>
       </div>
 
       <div class="divider" aria-hidden="true">──── ♥ ────</div>
-      <p class="signoff">I love Jisoo ♡</p>
+      <div class="motto-wrap">
+        <p class="motto-label">MY MOTTO</p>
+        <p class="motto"><span class="motto-sparkle" aria-hidden="true">✧</span>做自己喜歡的事，<br>閃閃發光！<span class="motto-sparkle" aria-hidden="true">✧</span></p>
+      </div>
     </section>
   </main>
 </body>
