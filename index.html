@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f7b8cb">
+  <title>賴郁雯｜我的個人介紹</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&display=swap');
+    :root { --pink:#f5a9c2; --deep:#17131a; --muted:#746b73; }
+    * { box-sizing:border-box; }
+    body {
+      margin:0; min-height:100vh; display:grid; place-items:center; padding:32px 18px;
+      font-family:'Noto Sans TC',sans-serif; color:var(--deep);
+      background:radial-gradient(circle at 12% 15%,#fff 0 7%,transparent 7.5%),
+                 radial-gradient(circle at 88% 82%,#fff8 0 8%,transparent 8.5%),
+                 linear-gradient(135deg,#fce4ec,#f5b5ca 55%,#f9dce7);
+    }
+    .card {
+      width:min(100%,680px); overflow:hidden; border:1px solid #ffffffb8; border-radius:30px;
+      background:#fffdfd; box-shadow:0 24px 70px #8e4c6530;
+    }
+    .hero {
+      position:relative; padding:42px 34px 38px; text-align:center; color:white;
+      background:linear-gradient(135deg,#17131a,#3a2633 65%,#a94f75);
+    }
+    .hero:before,.hero:after { content:"✦"; position:absolute; color:#ffd8e5; opacity:.8; font-size:25px; }
+    .hero:before { top:24px; left:28px; } .hero:after { right:30px; bottom:24px; }
+    .logo { display:inline-grid; place-items:center; width:74px; height:74px; border:2px solid #f7b6cc; border-radius:50%; color:#ffc6d9; font-weight:900; letter-spacing:2px; font-size:20px; }
+    .eyebrow { margin:18px 0 7px; color:#ffc6d9; font-size:12px; letter-spacing:4px; }
+    h1 { margin:0; font-size:clamp(30px,7vw,43px); letter-spacing:3px; }
+    .subtitle { margin:12px 0 0; color:#f8dce6; font-size:14px; letter-spacing:1px; }
+    main { padding:30px clamp(20px,6vw,42px) 36px; }
+    .intro { margin:0 0 24px; color:var(--muted); text-align:center; line-height:1.9; }
+    .grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:14px; }
+    .item { padding:20px; border:1px solid #f5dce5; border-radius:19px; background:linear-gradient(145deg,#fff,#fff5f8); }
+    .icon { font-size:23px; }
+    .label { margin:10px 0 5px; color:#a35b77; font-size:12px; letter-spacing:2px; }
+    .value { margin:0; font-size:18px; font-weight:700; }
+    .feature { grid-column:1/-1; display:flex; align-items:center; justify-content:space-between; gap:15px; background:#19151c; border:0; color:white; }
+    .feature .label { color:#f6aec7; }
+    .feature .value { font-size:20px; }
+    .heart { font-size:34px; }
+    .tag { display:inline-block; margin-top:10px; padding:5px 11px; border-radius:30px; background:#fbe2eb; color:#9b4567; font-size:12px; }
+    footer { padding:0 20px 25px; text-align:center; color:#a18b95; font-size:12px; letter-spacing:1px; }
+    @media (max-width:460px) { .grid { grid-template-columns:1fr; } .feature { grid-column:auto; } .hero { padding:36px 20px; } }
+  </style>
+</head>
+<body>
+  <article class="card">
+    <header class="hero">
+      <div class="logo">BP</div>
+      <p class="eyebrow">WELCOME TO MY PAGE</p>
+      <h1>嗨！我是賴郁雯</h1>
+      <p class="subtitle">一個熱愛追星、活力滿滿的人 ♡</p>
+    </header>
+    <main>
+      <p class="intro">歡迎來到我的小天地！這裡記錄我的喜好與日常，<br>準備好認識我了嗎？✨</p>
+      <section class="grid" aria-label="個人資料">
+        <div class="item">
+          <div class="icon">🎀</div>
+          <p class="label">MY NAME</p>
+          <p class="value">賴郁雯</p>
+        </div>
+        <div class="item">
+          <div class="icon">💗</div>
+          <p class="label">MY HOBBY</p>
+          <p class="value">追星</p>
+          <span class="tag">追星日常 ON</span>
+        </div>
+        <div class="item">
+          <div class="icon">🌹</div>
+          <p class="label">MY FAVORITE</p>
+          <p class="value">BLACKPINK JISOO</p>
+          <span class="tag">JISOO 我最愛！</span>
+        </div>
+        <div class="item feature">
+          <div>
+            <p class="label">MY SPECIAL SKILL</p>
+            <p class="value">專長：吵！🤣</p>
+            <span class="tag">音量全開・氣氛擔當</span>
+          </div>
+          <div class="heart">🖤💗</div>
+        </div>
+      </section>
+    </main>
+    <footer>MADE WITH LOVE · BLACKPINK IN YOUR AREA ✦</footer>
+  </article>
+</body>
+</html>
